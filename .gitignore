@@ -1,0 +1,26 @@
+# Environment and secrets
+.venv/
+venv/
+.env
+.env.local
+*.pem
+
+# Python
+*.pyc
+__pycache__/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Eval outputs and manual answers (optional: remove results/ to track predictions)
+results/
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
